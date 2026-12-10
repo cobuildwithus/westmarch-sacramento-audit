@@ -1,0 +1,12 @@
+{
+  "slug": "sacramento-audit",
+  "nodeId": "sacramento-audit",
+  "title": "Sacramento spending audit",
+  "shortLabel": "Sacramento audit",
+  "question": "Where does Sacramento's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-sacramento-audit",
+  "benchmarkToolsSha": null
+}
